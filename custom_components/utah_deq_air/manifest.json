@@ -1,0 +1,11 @@
+{
+  "domain": "utah_deq_air_quality",
+  "name": "Utah DEQ Air Quality",
+  "codeowners": ["@overad9658"],
+  "config_flow": true,
+  "documentation": "https://github.com/overad9658/ha-utah-deq-air-quality",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "version": "1.0.0",
+  "requirements": []
+}

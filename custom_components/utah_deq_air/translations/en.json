@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select Utah DEQ Monitoring Site",
+        "description": "Select the county/monitoring site you want to add.",
+        "data": {
+          "site_id": "Monitoring Site"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Utah DEQ air quality server or parse XML feed."
+    },
+    "abort": {
+      "already_configured": "This Utah DEQ monitoring site is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure Utah DEQ Air Quality",
+        "description": "Adjust settings for Utah DEQ Air Quality integration.",
+        "data": {
+          "update_interval": "Update Interval (minutes)"
+        }
+      }
+    }
+  }
+}
